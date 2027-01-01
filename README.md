@@ -18,6 +18,11 @@ metrics:
 pipeline_tag: translation
 ---
 
+## Live Demo & Model Weights
+
+- **Streamlit App:** https://deep-past-akkadian-translator.streamlit.app
+- **Hugging Face Model:** https://huggingface.co/Memolarousse/deep-past-byt5-akkadian
+- **Base Architecture:** Fine-tuned `byt5-small` (Old Assyrian transliteration → English)
 # Deep Past Challenge - Translate Akkadian to English
 
 Baseline Neural Machine Translation (NMT) project for Old Assyrian cuneiform transliterations using fine-tuned `byt5-small`.
