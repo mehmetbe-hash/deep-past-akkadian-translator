@@ -63,6 +63,3 @@ if st.button("Translate", type="primary"):
             st.write(pred)
         except Exception as e:
             st.error(f"Çeviri sırasında hata oluştu: {e}")
-```[cite: 17, 18]
-
-`mehmetbee/deep-past-byt5-akkadian` kısmını Hugging Face'te açtığınız gerçek model repo adıyla aynı yapmayı unutmayın[cite: 17].
