@@ -8,7 +8,7 @@ st.caption("Baseline NMT demo powered by fine-tuned ByT5-small on Old Assyrian t
 
 MODEL_ID = st.text_input(
     "Hugging Face Model ID",
-    value="mehmetbee/deep-past-byt5-akkadian",
+    value="Memolarousse/deep-past-byt5-akkadian",
 )
 
 @st.cache_resource(show_spinner="Model yükleniyor...")
